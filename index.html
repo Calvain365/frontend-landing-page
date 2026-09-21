@@ -1,76 +1,275 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
-    <title>Webpage Design</title>
-</head>
-<body>
-    <div class="main">
-        <div class="navbar">
-            <div class="icon">
-                <h2 class="logo">PraRoz</h2>
-            </div>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-            <div class="menu">
+    <meta name="description" content="Calvain - Web Design and Development">
+    <meta name="author" content="Calvain">
+
+    <title>Calvain | Web Design & Development</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="main">
+
+        <!-- =========================
+             NAVIGATION
+        ========================== -->
+        <header class="navbar">
+
+            <a href="#" class="logo">Calvain</a>
+
+            <nav class="menu" aria-label="Main navigation">
                 <ul>
-                    <li><a href="#">HOME</a></li>
-                    <li><a href="#">ABOUT</a></li>
-                    <li><a href="#">SERVICE</a></li>
-                    <li><a href="#">DESIGN</a></li>
-                    <li><a href="#">CONTACT</a></li>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#services">SERVICE</a></li>
+                    <li><a href="#projects">DESIGN</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
                 </ul>
-            </div>
+            </nav>
 
             <div class="search">
-                <input class="srch" type="search" placeholder="Type to text">
-                <a href="#"><button class="btn">search</button></a>
+                <input
+                    class="srch"
+                    type="search"
+                    placeholder="Type to text"
+                    aria-label="Search"
+                >
+                <button class="btn" type="button">Search</button>
             </div>
-        </div>
 
-        <div class="content">
-            <h1>Web Design & <br><span>Development</span> <br>course</h1>
+        </header>
 
-            <p class="par">
-                Learn modern web design and development from scratch. <br>
-                Build responsive, fast, and attractive websites using the latest technologies. <br>
-                Improve your skills with real-world projects and hands-on practice. <br>
-                Start your journey today and become a professional developer.
-                <br><br>
-                <span style="color: orange; font-weight: bold;">Calvain</span>
-            </p>
 
-            <button class="cn"><a href="#">JOIN US</a></button>
+        <!-- =========================
+             HERO
+        ========================== -->
+        <section class="content" id="home">
 
-            <div class="form">
+            <div class="hero-content">
+
+                <h1>
+                    Web Design & <br>
+                    <span>Development</span> <br>
+                    Course
+                </h1>
+
+                <p class="par">
+                    Learn modern web design and development from scratch.
+                    Build responsive, fast, and attractive websites using
+                    the latest technologies.
+                    <br>
+                    Improve your skills with real-world projects and
+                    hands-on practice.
+                    <br>
+                    Start your journey today and become a professional developer.
+                    <br><br>
+
+                    <strong>Calvain</strong>
+                </p>
+
+                <a href="#contact" class="cn">JOIN US</a>
+
+            </div>
+
+
+            <!-- =========================
+                 LOGIN FORM
+            ========================== -->
+            <div class="form" id="contact">
+
                 <h2>Login Here</h2>
 
-                <input type="email" name="email" placeholder="Enter Email Here">
-                <input type="password" placeholder="Enter Password Here">
+                <form>
 
-                <button class="btnn"><a href="#">Login</a></button>
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Enter Email Here"
+                        required
+                    >
+
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Enter Password Here"
+                        required
+                    >
+
+                    <button class="btnn" type="submit">
+                        Login
+                    </button>
+
+                </form>
 
                 <p class="link">
-                    Don't have an account<br>
+                    Don't have an account?
+                    <br>
                     <a href="#">Sign up Here!</a>
                 </p>
 
-                <!-- Icônes corrigées -->
                 <div class="icons">
-                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
-                    <a href="#"><ion-icon name="logo-whatsapp"></ion-icon></a>
-                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
-                    <a href="#"><ion-icon name="logo-youtube"></ion-icon></a>
-                    <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
-                    <a href="#"><ion-icon name="logo-tiktok"></ion-icon></a>
+
+                    <a href="#" aria-label="Facebook">
+                        <ion-icon name="logo-facebook"></ion-icon>
+                    </a>
+
+                    <a href="#" aria-label="WhatsApp">
+                        <ion-icon name="logo-whatsapp"></ion-icon>
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <ion-icon name="logo-twitter"></ion-icon>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <ion-icon name="logo-youtube"></ion-icon>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <ion-icon name="logo-instagram"></ion-icon>
+                    </a>
+
+                    <a href="#" aria-label="TikTok">
+                        <ion-icon name="logo-tiktok"></ion-icon>
+                    </a>
+
                 </div>
 
             </div>
-        </div>
-    </div>
 
-    <!-- Script Ionicons -->
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+        </section>
+
+
+        <!-- =========================
+             ABOUT
+        ========================== -->
+        <section class="extra-section" id="about">
+
+            <div class="section-container">
+
+                <span class="section-tag">ABOUT ME</span>
+
+                <h2>Creating modern digital experiences</h2>
+
+                <p>
+                    I am passionate about web development and digital solutions.
+                    I create clean, modern and responsive interfaces designed
+                    to work perfectly on computers, tablets and smartphones.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SERVICES
+        ========================== -->
+        <section class="extra-section" id="services">
+
+            <div class="section-container">
+
+                <span class="section-tag">MY SERVICES</span>
+
+                <h2>What I Can Do</h2>
+
+                <div class="services">
+
+                    <article class="service-card">
+                        <ion-icon name="code-slash-outline"></ion-icon>
+
+                        <h3>Web Development</h3>
+
+                        <p>
+                            Creation of modern and responsive websites.
+                        </p>
+                    </article>
+
+
+                    <article class="service-card">
+                        <ion-icon name="phone-portrait-outline"></ion-icon>
+
+                        <h3>Responsive Design</h3>
+
+                        <p>
+                            Websites adapted to smartphones, tablets and computers.
+                        </p>
+                    </article>
+
+
+                    <article class="service-card">
+                        <ion-icon name="color-palette-outline"></ion-icon>
+
+                        <h3>UI Design</h3>
+
+                        <p>
+                            Clean and attractive interfaces focused on user experience.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PROJECTS
+        ========================== -->
+        <section class="extra-section" id="projects">
+
+            <div class="section-container">
+
+                <span class="section-tag">MY WORK</span>
+
+                <h2>Projects</h2>
+
+                <p>
+                    Discover my academic and personal projects in
+                    web development and digital solutions.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FOOTER
+        ========================== -->
+        <footer class="footer">
+
+            <p>
+                © 2026 Calvain. All rights reserved.
+            </p>
+
+            <p>
+                Web Design & Development
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- Ionicons -->
+    <script
+        type="module"
+        src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js">
+    </script>
+
+    <script
+        nomodule
+        src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js">
+    </script>
 
 </body>
 </html>
+
